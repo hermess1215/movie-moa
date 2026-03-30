@@ -1,0 +1,208 @@
+.card {
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--bg-surface);
+  border: 1px solid var(--border-default);
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  border-color: var(--border-strong);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+}
+
+/* ─── 포스터 ─── */
+.poster {
+  position: relative;
+  aspect-ratio: 2 / 3;
+  overflow: hidden;
+  display: flex;
+  align-items: flex-end;
+}
+
+/* 상태 뱃지 */
+.badge {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  z-index: 2;
+  padding: 3px 8px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.badgeShowing {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.badgeUpcoming {
+  background: var(--color-info);
+  color: #fff;
+}
+
+/* 찜 버튼 */
+.wishBtn {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  z-index: 2;
+  font-size: 20px;
+  color: rgba(255, 255, 255, 0.4);
+  line-height: 1;
+  padding: 2px;
+  transition: color 0.15s, transform 0.15s;
+}
+
+.wishBtn:hover {
+  transform: scale(1.2);
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.wishlisted {
+  color: var(--color-wish) !important;
+}
+
+/* 포스터 하단 그라데이션 + 제목 */
+.posterTitle {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 28px 10px 10px;
+  background: linear-gradient(transparent, rgba(0, 0, 0, 0.82));
+  font-size: 12px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.88);
+  text-align: center;
+  line-height: 1.4;
+  word-break: keep-all;
+}
+
+/* 호버 오버레이 */
+.overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.58);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+}
+
+.card:hover .overlay {
+  opacity: 1;
+}
+
+.scheduleBtn {
+  padding: 10px 22px;
+  background: var(--color-primary);
+  color: #fff;
+  border-radius: 6px;
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.2px;
+  transition: opacity 0.15s;
+}
+
+.scheduleBtn:hover {
+  opacity: 0.88;
+}
+
+/* ─── 정보 영역 ─── */
+.info {
+  padding: 10px 12px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.title {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin: 0;
+}
+
+.genre {
+  font-size: 12px;
+  color: var(--text-secondary);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  color: var(--text-meta);
+}
+
+.dot {
+  color: var(--text-muted);
+}
+
+.score {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+}
+
+.star {
+  color: var(--color-star);
+  font-size: 12px;
+  line-height: 1;
+}
+
+.scoreVal {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--text-secondary);
+}
+
+/* 예매처 태그 */
+.cinemas {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+  margin-top: 3px;
+}
+
+.cinemaTag {
+  padding: 2px 7px;
+  border-radius: 4px;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.2px;
+}
+
+.tagCgv {
+  background: rgba(232, 68, 42, 0.14);
+  color: var(--color-cgv);
+  border: 1px solid rgba(232, 68, 42, 0.28);
+}
+
+.tagLotte {
+  background: rgba(72, 136, 232, 0.14);
+  color: var(--color-lotte);
+  border: 1px solid rgba(72, 136, 232, 0.28);
+}
+
+.tagMega {
+  background: rgba(136, 72, 232, 0.14);
+  color: var(--color-mega);
+  border: 1px solid rgba(136, 72, 232, 0.28);
+}

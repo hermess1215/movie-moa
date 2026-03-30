@@ -1,0 +1,436 @@
+.main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 80px 24px 60px;
+}
+
+.backBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 28px;
+  font-size: 14px;
+  color: var(--text-secondary);
+  padding: 6px 0;
+  transition: color 0.15s;
+}
+
+.backBtn:hover {
+  color: var(--text-primary);
+}
+
+/* ─── Hero ─── */
+.hero {
+  display: flex;
+  gap: 40px;
+  margin-bottom: 56px;
+}
+
+.posterWrap {
+  flex-shrink: 0;
+  width: 220px;
+}
+
+.poster {
+  width: 100%;
+  aspect-ratio: 2 / 3;
+  border-radius: 10px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  padding: 16px 12px 14px;
+  border: 1px solid var(--border-default);
+}
+
+.posterTitle {
+  font-size: 14px;
+  font-weight: 500;
+  color: rgba(255, 255, 255, 0.85);
+  text-align: center;
+  line-height: 1.4;
+  word-break: keep-all;
+}
+
+.info {
+  flex: 1;
+  padding-top: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 4px;
+  font-size: 11px;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.badgeShowing {
+  background: var(--color-primary);
+  color: #fff;
+}
+
+.badgeUpcoming {
+  background: var(--color-info);
+  color: #fff;
+}
+
+.title {
+  font-size: 28px;
+  font-weight: 500;
+  color: var(--text-primary);
+  letter-spacing: -0.5px;
+  margin: 0;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 14px;
+  color: var(--text-secondary);
+  flex-wrap: wrap;
+}
+
+.dot {
+  color: var(--text-muted);
+}
+
+.scoreRow {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.star {
+  color: var(--color-star);
+  font-size: 16px;
+  line-height: 1;
+}
+
+.scoreVal {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.scoreMax {
+  font-size: 14px;
+  color: var(--text-muted);
+}
+
+.synopsis {
+  font-size: 14px;
+  color: var(--text-secondary);
+  line-height: 1.75;
+  word-break: keep-all;
+  border-left: 2px solid var(--border-strong);
+  padding-left: 14px;
+}
+
+.cinemaChips {
+  display: flex;
+  gap: 6px;
+}
+
+.chip {
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.chipCgv {
+  background: rgba(232, 68, 42, 0.14);
+  color: var(--color-cgv);
+  border: 1px solid rgba(232, 68, 42, 0.28);
+}
+
+.chipLotte {
+  background: rgba(72, 136, 232, 0.14);
+  color: var(--color-lotte);
+  border: 1px solid rgba(72, 136, 232, 0.28);
+}
+
+.chipMega {
+  background: rgba(136, 72, 232, 0.14);
+  color: var(--color-mega);
+  border: 1px solid rgba(136, 72, 232, 0.28);
+}
+
+.wishBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 20px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+  border: 1px solid var(--border-strong);
+  color: var(--text-secondary);
+  background: transparent;
+  width: fit-content;
+  transition: all 0.15s;
+}
+
+.wishBtn:hover {
+  border-color: var(--color-wish);
+  color: var(--color-wish);
+}
+
+.wishlisted {
+  border-color: var(--color-wish) !important;
+  color: var(--color-wish) !important;
+  background: rgba(232, 68, 42, 0.08) !important;
+}
+
+/* ─── 시간표 ─── */
+.scheduleSection {
+  border-top: 1px solid var(--border-divider);
+  padding-top: 36px;
+}
+
+.scheduleTitle {
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+/* 날짜 탭 */
+.datePicker {
+  display: flex;
+  gap: 6px;
+  margin-bottom: 28px;
+  overflow-x: auto;
+  padding-bottom: 4px;
+}
+
+.datePicker::-webkit-scrollbar {
+  height: 2px;
+}
+
+.datePicker::-webkit-scrollbar-thumb {
+  background: var(--border-strong);
+  border-radius: 2px;
+}
+
+.dayBtn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 10px 18px;
+  border-radius: 8px;
+  border: 1px solid var(--border-default);
+  background: transparent;
+  color: var(--text-secondary);
+  flex-shrink: 0;
+  transition: all 0.15s;
+  min-width: 64px;
+}
+
+.dayBtn:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-hover);
+}
+
+.dayBtnActive {
+  border-color: var(--color-primary) !important;
+  background: rgba(232, 68, 42, 0.08) !important;
+  color: var(--color-primary) !important;
+}
+
+.dayLabel {
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.dayDate {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.dayBtnActive .dayDate {
+  color: rgba(232, 68, 42, 0.7);
+}
+
+/* 예매처 그룹 */
+.scheduleGroups {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.companyGroup {
+  border: 1px solid var(--border-default);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.companyHeader {
+  padding: 10px 18px;
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+}
+
+.headerCgv {
+  background: rgba(232, 68, 42, 0.1);
+  color: var(--color-cgv);
+  border-bottom: 1px solid rgba(232, 68, 42, 0.15);
+}
+
+.headerLotte {
+  background: rgba(72, 136, 232, 0.1);
+  color: var(--color-lotte);
+  border-bottom: 1px solid rgba(72, 136, 232, 0.15);
+}
+
+.headerMega {
+  background: rgba(136, 72, 232, 0.1);
+  color: var(--color-mega);
+  border-bottom: 1px solid rgba(136, 72, 232, 0.15);
+}
+
+.cinemaRow {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 14px 18px;
+  border-bottom: 1px solid var(--border-divider);
+}
+
+.cinemaRow:last-child {
+  border-bottom: none;
+}
+
+.cinemaInfo {
+  flex-shrink: 0;
+  width: 180px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.cinemaName {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.cinemaAddr {
+  font-size: 12px;
+  color: var(--text-muted);
+  line-height: 1.4;
+}
+
+/* 시간 슬롯 */
+.slots {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.slot {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+  padding: 8px 14px;
+  border-radius: 6px;
+  border: 1px solid var(--border-default);
+  background: var(--bg-surface);
+  color: var(--text-secondary);
+  text-decoration: none;
+  transition: all 0.15s;
+  min-width: 72px;
+}
+
+.slot:hover {
+  border-color: var(--border-strong);
+  background: var(--bg-hover);
+  color: var(--text-primary);
+}
+
+.slotImax {
+  border-color: rgba(72, 136, 192, 0.4) !important;
+  background: rgba(72, 136, 192, 0.08) !important;
+  color: var(--color-imax) !important;
+}
+
+.slotImax:hover {
+  border-color: var(--color-imax) !important;
+  background: rgba(72, 136, 192, 0.14) !important;
+}
+
+.slot4dx {
+  border-color: rgba(192, 72, 88, 0.4) !important;
+  background: rgba(192, 72, 88, 0.08) !important;
+  color: var(--color-4dx) !important;
+}
+
+.slot4dx:hover {
+  border-color: var(--color-4dx) !important;
+  background: rgba(192, 72, 88, 0.14) !important;
+}
+
+.slotTime {
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.slotMeta {
+  font-size: 10px;
+  opacity: 0.75;
+  white-space: nowrap;
+}
+
+/* Not found */
+.notFound {
+  text-align: center;
+  padding: 120px 0;
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  align-items: center;
+}
+
+.backLink {
+  color: var(--color-primary);
+  font-size: 14px;
+}
+
+/* 반응형 */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+    gap: 24px;
+  }
+
+  .posterWrap {
+    width: 160px;
+  }
+
+  .title {
+    font-size: 22px;
+  }
+
+  .cinemaInfo {
+    width: 140px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cinemaRow {
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .cinemaInfo {
+    width: auto;
+  }
+}

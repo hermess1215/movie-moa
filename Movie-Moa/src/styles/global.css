@@ -1,0 +1,99 @@
+:root {
+  /* 배경 */
+  --bg-base: #0d0d0f;
+  --bg-surface: #1a1a1e;
+  --bg-sub: #131316;
+  --bg-hover: #1e1e24;
+
+  /* 포인트 */
+  --color-primary: #e8442a;
+  --color-wish: #e8442a;
+
+  /* 보조 */
+  --color-info: #4888e8;
+  --color-kakao: #fee500;
+  --color-kakao-text: #191919;
+
+  /* 텍스트 */
+  --text-primary: #f0ede8;
+  --text-secondary: #a8a8b0;
+  --text-muted: #555560;
+  --text-tab: #666670;
+  --text-meta: #888890;
+
+  /* 보더 */
+  --border-default: #2a2a2e;
+  --border-strong: #2e2e34;
+  --border-divider: #1e1e22;
+
+  /* 특수 */
+  --color-star: #f0c040;
+  --color-cgv: #e8442a;
+  --color-lotte: #4888e8;
+  --color-mega: #8848e8;
+  --color-imax: #4888c0;
+  --color-4dx: #c04858;
+  --color-success: #4caf80;
+  --color-error: #e8442a;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 14px;
+  line-height: 1.5;
+  color-scheme: dark;
+}
+
+body {
+  font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', -apple-system,
+    BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  background-color: var(--bg-base);
+  color: var(--text-primary);
+  min-height: 100vh;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+}
+
+input,
+textarea {
+  font-family: inherit;
+  font-size: inherit;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-weight: 500;
+  line-height: 1.3;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
